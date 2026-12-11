@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Mine · Automation monitor</title><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<aside class="sidebar"><a class="brand" href="/" aria-label="Mine home"><span class="brand-icon">m<span>·</span></span>mine</a><div class="workspace-label">YOUR WORKSPACE</div><a href="#overview" class="nav active"><span>▦</span> Overview <span class="nav-dot"></span></a><div class="sidebar-bottom"><span class="connection-dot"></span> Local workspace<p>Windows Task Scheduler<br>Folder: \Mine\</p><div class="readonly">Read-only monitor</div></div></aside>
+<main id="overview"><header><div class="breadcrumb">Workspace <span>/</span> Automations</div><div class="header-right"><span id="mode">Connecting to Windows</span><span class="avatar">M</span></div></header>
+<div class="page"><div class="page-title"><div><div class="eyebrow">YOUR AUTOMATIONS, AT A GLANCE</div><h1>Automation overview<span>.</span></h1><p>A clear view of what’s running, what’s next, and what needs attention.</p></div><button id="refresh" class="refresh">↻ <span>Refresh</span></button></div>
+<div id="banner" class="banner" role="status" hidden></div>
+<div id="stats" class="stats" aria-label="Automation totals"></div>
+<div class="section-title"><h2>Scheduled automations <span id="task-count"></span></h2><span class="folder-label">▱ &nbsp; Mine</span></div>
+<div class="toolbar"><div id="filters" class="filters" aria-label="Filter by status"><button data-filter="all" class="selected">All tasks</button><button data-filter="attention">Needs attention</button><button data-filter="running">Running</button><button data-filter="success">Completed</button><button data-filter="disabled">Disabled</button></div><label class="search"><span>⌕</span><input id="search" placeholder="Search automations…" aria-label="Search automations"></label></div>
+<div class="table-wrap"><table><thead><tr><th><button id="sort-name">AUTOMATION ↕</button></th><th>LAST RESULT</th><th>SCHEDULE</th><th><button id="sort-next">NEXT RUN ↕</button></th><th>LAST RUN</th><th></th></tr></thead><tbody id="tasks"><tr><td colspan="6" class="empty">Reading your Mine tasks from Windows…</td></tr></tbody></table></div>
+<div class="table-footer"><span id="shown">Connecting…</span><span id="updated">Auto-refresh every 30 seconds</span></div>
+<div class="lower-grid"><section class="upcoming"><div class="panel-heading"><h2>Coming up next</h2><span>FROM TASK SCHEDULER</span></div><div id="upcoming" class="upcoming-list"><p class="muted">Waiting for schedule…</p></div></section><section class="scheduler-note"><span class="note-icon">◷</span><h2>Your schedule stays in Windows.</h2><p>Mine reads your existing tasks and their local logs. Task Scheduler continues to manage every trigger and execution.</p><div>\Mine\ only <span>·</span> No changes to your scripts</div></section></div>
+<footer><span><i class="connection-dot"></i> <span id="connection">Connecting</span></span><span>LOCAL TO THIS COMPUTER <b>·</b> MINE MONITOR</span></footer></div></main>
+<dialog id="detail"><div class="drawer-top"><span>TASK DETAILS</span><button id="close-detail" aria-label="Close task details">×</button></div><div id="detail-content"></div></dialog>
+</body></html>

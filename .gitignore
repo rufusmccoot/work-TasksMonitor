@@ -1,0 +1,30 @@
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Runtime output
+*.log
+*.pid
+
+# Machine-specific task exports and inspection notes
+/inspection-tasks.json
+/INSPECTION.md
+
+# Local credentials and settings
+.env
+.env.*
+!.env.example
+secrets.txt
+secrets.*
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store

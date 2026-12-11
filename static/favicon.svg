@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <title>Mine automation scheduler</title>
+  <rect x="2" y="3" width="24" height="25" rx="4" fill="#dceaf1" stroke="#526b7e" stroke-width="1.5"/>
+  <path d="M6 3h16a4 4 0 0 1 4 4v4H2V7a4 4 0 0 1 4-4Z" fill="#4c87b4"/>
+  <path d="M8 2v5M20 2v5" stroke="#eaf3f7" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M7 15h3m4 0h3M7 20h3m-3 5h3" stroke="#8199aa" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="22" cy="22" r="9" fill="#f0c76d" stroke="#775c2e" stroke-width="1.5"/>
+  <circle cx="22" cy="22" r="6.5" fill="#fff7df"/>
+  <path d="M22 17.5V22l3 2" fill="none" stroke="#354b55" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="22" r="1" fill="#354b55"/>
+</svg>
